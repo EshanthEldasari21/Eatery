@@ -1,0 +1,52 @@
+.foodCard {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 12px;
+
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.foodImage {
+  border-radius: 16px;
+  height: 25vh;
+  padding: 12px;
+  padding-top: 20px;
+  
+}
+
+.foodTitle {
+  font-size: 1.25rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.price {
+  color: #047857;
+  font-weight: 600;
+}
+
+.restaurant {
+  color: #4B5563;
+  font-size: 0.875rem;
+}
+
+.rating {
+  color: #FBBF24;
+  font-size: 0.875rem;
+}
+
+.category {
+  color: #2563EB;
+  font-size: 0.875rem;
+}
+
+
+.cardOptions{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+

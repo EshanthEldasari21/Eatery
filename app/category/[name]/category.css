@@ -1,0 +1,42 @@
+
+.breakfastItems {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  
+}
+
+.bfHeading{
+    margin-left: 10px;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 35px;
+    
+}
+.breakfastPage{
+    margin-left: 40px;
+}
+
+.bfHeader{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: -20px;
+}
+
+.arrow{
+  padding: 4px 8px;
+  background-color: #cacaca00;
+  border: none;
+  color: rgb(142, 27, 27);
+  font-size: 25px;
+  
+}
+
+.bfSideHeading{
+  margin-left: 15px;
+  color: black;
+  margin-top: -5px;
+}
